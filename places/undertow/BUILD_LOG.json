@@ -1,0 +1,21 @@
+{
+  "hall": "place_undertow",
+  "mode": "oneshot",
+  "at": "2026-07-19T07:41:08Z",
+  "files": [
+    "places/undertow/generators.py",
+    "places/undertow/place.py",
+    "places/undertow/__init__.py"
+  ],
+  "calls": [
+    {
+      "label": "oneshot place_undertow",
+      "seconds": 572.7,
+      "prompt_tokens": 2855,
+      "cached_tokens": 0,
+      "completion_tokens": 19503,
+      "cost_usd": 0.3011
+    }
+  ],
+  "total_cost_usd": 0.3011
+}

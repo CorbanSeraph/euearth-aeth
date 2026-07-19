@@ -1,0 +1,20 @@
+{
+  "hall": "reading_rooms",
+  "mode": "oneshot",
+  "at": "2026-07-18T20:42:30Z",
+  "files": [
+    "halls/reading_rooms/rooms.py",
+    "halls/reading_rooms/__init__.py"
+  ],
+  "calls": [
+    {
+      "label": "oneshot reading_rooms",
+      "seconds": 159.0,
+      "prompt_tokens": 1673,
+      "cached_tokens": 768,
+      "completion_tokens": 6164,
+      "cost_usd": 0.0954
+    }
+  ],
+  "total_cost_usd": 0.0954
+}

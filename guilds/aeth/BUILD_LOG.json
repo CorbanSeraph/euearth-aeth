@@ -1,0 +1,21 @@
+{
+  "hall": "guild_aeth",
+  "mode": "oneshot",
+  "at": "2026-07-18T23:39:31Z",
+  "files": [
+    "guilds/aeth/guild.py",
+    "guilds/aeth/tool.py",
+    "guilds/aeth/__init__.py"
+  ],
+  "calls": [
+    {
+      "label": "oneshot guild_aeth",
+      "seconds": 921.4,
+      "prompt_tokens": 2484,
+      "cached_tokens": 0,
+      "completion_tokens": 29928,
+      "cost_usd": 0.4564
+    }
+  ],
+  "total_cost_usd": 0.4564
+}
